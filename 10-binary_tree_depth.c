@@ -1,6 +1,6 @@
 #include "binary_trees.h"
 /**
- * binary_tree_depth - Measures the depth of a node without recursion
+ * binary_tree_depth - Measures the depth of a node
  * @tree: Pointer to the node to measure
  *
  * Return: Depth of the node, or 0 if tree is NULL
